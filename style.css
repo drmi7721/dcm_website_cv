@@ -150,7 +150,7 @@ img {
 }
 
 .hero h1 {
-    font-size: clamp(70px, 11vw, 180px);
+    font-size: clamp(45px, 7vw, 110px);
     font-weight: 700;
     letter-spacing: -2px;
     text-transform: uppercase;
